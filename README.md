@@ -1,0 +1,8 @@
+- [gator](https://github.com/MoXcz/gator): Go and TypeScript
+- [pokedexcli](https://github.com/MoXcz/pokedexcli): Go and TypeScript
+- [httpfromtcp](https://github.com/MoXcz/httpfromtcp): Go
+- [webcrawler](https://github.com/MoXcz/web-crawler): Go
+- [static-site-generator](https://github.com/MoXcz/static-site-generator): Python
+- [chirpy](https://github.com/MoXcz/chirpy): Go
+- [bookbot](https://github.com/MoXcz/bookbot): Python
+- [asteroids](https://github.com/MoXcz/asteroids): Python
