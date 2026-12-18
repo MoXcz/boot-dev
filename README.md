@@ -6,4 +6,4 @@
 - [chirpy](https://github.com/MoXcz/chirpy): Go
 - [bookbot](https://github.com/MoXcz/bookbot): Python
 - [asteroids](https://github.com/MoXcz/asteroids): Python
-- [learn-c](https://www.boot.dev/courses/learn-c): Learn C
+- [learn-c](https://github.com/MoXcz/learn-c): Learn C
